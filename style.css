@@ -1,0 +1,25 @@
+body {
+  background-color: #111111;
+  color: #f5f5f5;
+  margin: 0;
+  padding: 40px 20px;
+  line-height: 1.6;
+}
+
+h1 {
+  font-family: "Postoni", "Bodoni MT", Didot, Georgia, serif;
+  font-size: 28pt;
+  margin-bottom: 14px;
+}
+
+h2, h3 {
+  font-family: "Postoni", "Bodoni MT", Didot, Georgia, serif;
+  font-size: 20pt;
+  margin-bottom: 12px;
+}
+
+p {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 12pt;
+  max-width: 600px;
+}
